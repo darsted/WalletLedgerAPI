@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WalletLedger.Core/WalletLedger.Core.csproj" />
+  <Project Path="WalletLedger.Infrastructure/WalletLedger.Infrastructure.csproj" />
+  <Project Path="WalletLedger.Tests/WalletLedger.Tests.csproj" />
+  <Project Path="WalletLedgerAPI/WalletLedger.API.csproj" />
+</Solution>

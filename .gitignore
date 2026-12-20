@@ -1,0 +1,22 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Результаты сборки
+bin/
+obj/
+
+# Секреты и локальная конфигурация
+appsettings.Development.json
+secrets.json
+
+# Тестовые результаты
+TestResults/
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db

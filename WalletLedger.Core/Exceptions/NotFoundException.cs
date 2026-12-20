@@ -1,0 +1,9 @@
+﻿namespace WalletLedger.Core.Exceptions;
+
+// Использую это исключение, когда запрашиваемый объект не найден
+public class NotFoundException : Exception
+{
+    public NotFoundException(string message) : base(message)
+    {
+    }
+}
